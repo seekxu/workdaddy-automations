@@ -16,8 +16,7 @@
    ├─ hello-workdaddy.json
    ├─ daily-account-checkin.json
    ├─ daily-growth-streak-claim.json
-   ├─ buddy-travel.json
-   └─ close-buddy-popups.json
+   └─ buddy-travel.json
 ```
 
 `tasks/` 目录中的每个 `.json` 文件都是一个自动化任务，可以是本地任务 JSON，也可以是 `workdaddy.automation-package` 格式的任务包。
@@ -53,7 +52,6 @@ cd workdaddy-automations
 | `daily-account-checkin.json` | 循环账号静默签到 |
 | `daily-growth-streak-claim.json` | 每日领取连续登录奖励 |
 | `buddy-travel.json` | 派猫猫旅行 |
-| `close-buddy-popups.json` | 页面就绪后自动关闭首页弹窗 |
 
 ## 任务格式
 
