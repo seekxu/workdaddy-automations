@@ -1,8 +1,10 @@
 # WorkDaddy 自动化任务示例仓库
 
-本仓库是 WorkDaddy 自动化任务的公开示例仓库，演示如何通过仓库提供可发现的自动化任务。
+本仓库是 WorkDaddy 自动化任务的公开示例仓库，用于演示 `tasks/` 目录结构和任务 JSON 格式。
 
-> 仓库简介中已包含关键词 `WorkDaddyAutomationRepository`，WorkDaddy 会通过该关键词自动收录仓库，并读取 `tasks/` 目录下的 `*.json` 任务文件。
+> **注意：本示例仓库未在仓库简介中添加自动发现标识 `WorkDaddyAutomationRepository`，因此本仓库本身不会出现在 WorkDaddy 的公开任务发现列表中。**
+
+如果你基于本仓库创建自己的公开自动化任务仓库，需要在**你自己的仓库简介**中加入关键词 `WorkDaddyAutomationRepository`，WorkDaddy 才会自动收录该仓库并读取其中的 `tasks/*.json` 任务文件。
 
 ## 目录结构
 
@@ -22,14 +24,13 @@
 
 ## 使用方式
 
-### 方式一：在 WorkDaddy 中直接发现
+### 方式一：直接查看示例
 
-1. 打开 WorkDaddy 的「自动化」页
-2. 点击「发现更多自动化任务」
-3. 在列表中找到来自本仓库的任务
-4. 点击「导入」，导入后的任务默认停用，确认安全后再启用
+1. 打开本仓库的 `tasks/` 目录，查看示例任务 JSON
+2. 在 WorkDaddy 的「自动化」页手动导入或参考示例创建任务
+3. 本仓库本身不会被公开任务发现列表收录
 
-### 方式二：克隆后修改为自己的任务仓库
+### 方式二：克隆后创建自己的任务仓库
 
 ```bash
 git clone https://github.com/seekxu/workdaddy-automations.git
@@ -39,7 +40,10 @@ cd workdaddy-automations
 1. 删除 `tasks/` 中不需要的示例任务
 2. 把自己的自动化任务 JSON 放入 `tasks/` 目录
 3. 提交并推送到 GitHub 或 Gitee
-4. 在仓库简介中加入关键词 `WorkDaddyAutomationRepository`
+4. **在你自己的仓库简介中加入关键词 `WorkDaddyAutomationRepository`**
+5. 在 WorkDaddy 的「自动化 → 发现更多自动化任务」中刷新，即可看到你的任务
+
+> 只有仓库简介包含 `WorkDaddyAutomationRepository` 的公开仓库才会被自动发现；本示例仓库故意未添加该标识，避免示例任务出现在公开任务列表中。
 
 ## 示例任务
 
